@@ -1,6 +1,6 @@
 ---
-name: Custom issue template
-about: Describe this issue template's purpose here.
+name: User story
+about: This is a template for creating stories
 title: ''
 labels: ''
 assignees: ''
